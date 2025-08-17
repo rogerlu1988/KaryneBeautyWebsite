@@ -1,0 +1,28 @@
+# Git Commands to Push Karyne Beauty Website to GitHub
+
+# 1. Initialize git repository
+git init
+
+# 2. Add remote origin (your GitHub repository)
+git remote add origin https://github.com/rogerlu1988/KaryneBeautyWebsite.git
+
+# 3. Add all files to staging
+git add .
+
+# 4. Commit with descriptive message
+git commit -m "Initial commit: Complete Karyne Beauty website frontend
+
+- Responsive HTML structure with navigation, hero, services, about, gallery, testimonials, contact, and booking sections
+- Modern CSS with animations, hover effects, and mobile-first responsive design
+- Interactive JavaScript with form validation, testimonial slider, and smooth scrolling
+- Ready for MERN stack integration with suggested API endpoints
+- Includes README with setup and integration instructions"
+
+# 5. Set main branch (if needed)
+git branch -M main
+
+# 6. Push to GitHub
+git push -u origin main
+
+# Note: You may need to authenticate with GitHub
+# If prompted, use your GitHub username and personal access token (not password)
